@@ -74,6 +74,8 @@ Leave-one-out jackknife standard deviation for slope uncertainty quantification.
 bam(memory_level ~ s(age) + s(span) + s(se) + birth_cohort, 
     weights = precision_weights, method = "fREML")
 ```
+### Hierarchical Bayesian Model
+The hierarchical model combines level, slope and retest effects within one model to estimate the overall cohort effect. While the code provided here cannot be run without the actual data, the provided files show the structure of the model and the age-period-cohort bounding analysis approach.
 
 ## Clinical Relevance
 
